@@ -1,0 +1,62 @@
+[
+    {
+        "name": "csrftoken",
+        "value": "w2KWXaRH8Lesfnzz0muOpM",
+        "path": "/",
+        "domain": ".instagram.com",
+        "secure": true,
+        "httpOnly": false,
+        "expiry": 1806632508,
+        "sameSite": "None"
+    },
+    {
+        "name": "datr",
+        "value": "O66faTCm0O_b71wXvEy5fl2k",
+        "path": "/",
+        "domain": ".instagram.com",
+        "secure": true,
+        "httpOnly": true,
+        "expiry": 1806632508,
+        "sameSite": "None"
+    },
+    {
+        "name": "ig_did",
+        "value": "C2231610-4A62-4D56-84D4-3ACB8E602DEB",
+        "path": "/",
+        "domain": ".instagram.com",
+        "secure": true,
+        "httpOnly": true,
+        "expiry": 1803608508,
+        "sameSite": "None"
+    },
+    {
+        "name": "mid",
+        "value": "aZ-uOwALAAG0F8yWqGTiRYl7Fzcd",
+        "path": "/",
+        "domain": ".instagram.com",
+        "secure": true,
+        "httpOnly": false,
+        "expiry": 1806632508,
+        "sameSite": "None"
+    },
+    {
+        "name": "dpr",
+        "value": "1.25",
+        "path": "/",
+        "domain": ".instagram.com",
+        "secure": true,
+        "httpOnly": false,
+        "expiry": 1772677322,
+        "sameSite": "None"
+    },
+    {
+        "name": "wd",
+        "value": "1280x735",
+        "path": "/",
+        "domain": ".instagram.com",
+        "secure": true,
+        "httpOnly": false,
+        "expiry": 1772677322,
+        "sameSite": "Lax"
+    }
+]
